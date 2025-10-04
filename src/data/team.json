@@ -1,0 +1,172 @@
+{
+  "team": [
+    {
+      "id": 1,
+      "name": "Lucía González",
+      "role": "Líder de Diseño UX/UI",
+      "bio": "Apasionada por crear experiencias digitales que realmente impacten la vida de las personas. Con 4 años de experiencia en diseño centrado en el usuario.",
+      "image": "/api/placeholder/300/300",
+      "skills": [
+        "Figma",
+        "Adobe XD",
+        "User Research",
+        "Prototyping",
+        "Design Systems"
+      ],
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/lucia-gonzalez-ux",
+        "behance": "https://behance.net/lucia-designs",
+        "email": "lucia@codigorosa.dev"
+      },
+      "achievements": [
+        "Rediseño completo de 3 aplicaciones con 40% mejora en retención",
+        "Certificación en Google UX Design",
+        "Speaker en 5 conferencias de diseño UX"
+      ],
+      "currentFocus": "Diseño inclusivo y accesibilidad web",
+      "funFact": "Colecciona plantas y cada proyecto tiene su propia suculenta de la suerte 🌵"
+    },
+    {
+      "id": 2,
+      "name": "Valentina Martínez",
+      "role": "Desarrolladora Frontend",
+      "bio": "Especialista en React y arquitecturas frontend escalables. Me encanta transformar diseños complejos en código limpio y performante.",
+      "image": "/api/placeholder/300/300",
+      "skills": ["React", "TypeScript", "Next.js", "TailwindCSS", "Testing"],
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/valentina-martinez-dev",
+        "github": "https://github.com/valentina-codes",
+        "email": "valentina@codigorosa.dev"
+      },
+      "achievements": [
+        "Contribuidora open source con 500+ stars en GitHub",
+        "Optimizó performance de apps con 60% mejora en Core Web Vitals",
+        "Mentor de 20+ desarrolladoras junior"
+      ],
+      "currentFocus": "Performance optimization y Web Components",
+      "funFact": "Puede resolver un cubo de Rubik en menos de 2 minutos mientras debuggea código 🧩"
+    },
+    {
+      "id": 3,
+      "name": "Sofía Ramírez",
+      "role": "Estratega de Contenidos",
+      "bio": "Experta en crear narrativas digitales que conecten con audiencias. Combino data analytics con storytelling para maximizar el impacto.",
+      "image": "/api/placeholder/300/300",
+      "skills": [
+        "Content Strategy",
+        "SEO",
+        "Analytics",
+        "Copywriting",
+        "Social Media"
+      ],
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/sofia-ramirez-content",
+        "medium": "https://medium.com/@sofia-estratega",
+        "email": "sofia@codigorosa.dev"
+      },
+      "achievements": [
+        "Aumentó el tráfico orgánico 300% en 6 meses para 3 startups",
+        "Contenidos virales con 1M+ impresiones en redes sociales",
+        "Estratega de lanzamiento de 10+ productos tech"
+      ],
+      "currentFocus": "Content marketing para startups tech lideradas por mujeres",
+      "funFact": "Escribe mejores copies después de las 11 PM con una taza de té de manzanilla ☕"
+    },
+    {
+      "id": 4,
+      "name": "Emma Torres",
+      "role": "Creatividad e Innovación IA",
+      "bio": "Pionera en integrar IA en procesos creativos. Exploro las fronteras entre tecnología y arte para crear soluciones innovadoras.",
+      "image": "/api/placeholder/300/300",
+      "skills": [
+        "AI/ML",
+        "Python",
+        "Creative Coding",
+        "Data Science",
+        "Innovation"
+      ],
+      "socialLinks": {
+        "linkedin": "https://linkedin.com/in/emma-torres-ai",
+        "github": "https://github.com/emma-ai-creative",
+        "email": "emma@codigorosa.dev"
+      },
+      "achievements": [
+        "Desarrolló 5 herramientas de IA que ahorran 100+ horas/mes al equipo",
+        "Ponente en AI & Creativity Summit 2024",
+        "Research publicado en 2 journals internacionales de IA"
+      ],
+      "currentFocus": "Ética en IA y creative automation responsable",
+      "funFact": "Entrena modelos de IA mientras hace yoga matutino, dice que mejora su creatividad 🧘‍♀️"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "María Elena Castro",
+      "role": "CEO de TechStart Latina",
+      "company": "TechStart Latina",
+      "content": "Código Rosa transformó completamente nuestra plataforma. Su enfoque en inclusión y experiencia de usuario es excepcional. El equipo no solo entrega código de calidad, sino soluciones que realmente impactan.",
+      "rating": 5,
+      "project": "Plataforma E-Learning Inclusiva",
+      "image": "/api/placeholder/80/80"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Ana Sofía Vargas",
+      "role": "Directora de Innovación",
+      "company": "EcoFund International",
+      "content": "El dashboard de analíticas que desarrollaron nos permitió visualizar nuestro impacto de manera clara y convincente. Gracias a eso, conseguimos 40% más de funding para nuestros proyectos ambientales.",
+      "rating": 5,
+      "project": "Dashboard de Analíticas Sostenibles",
+      "image": "/api/placeholder/80/80"
+    },
+    {
+      "id": 3,
+      "name": "Isabella Mendoza",
+      "role": "Fundadora",
+      "company": "Mujeres Emprendedoras MX",
+      "content": "La app de gestión financiera que crearon es exactamente lo que nuestras emprendedoras necesitaban. Interfaz intuitiva, funciones poderosas y un diseño que inspira confianza. ¡Increíble trabajo!",
+      "rating": 5,
+      "project": "App de Gestión Financiera para Mujeres",
+      "image": "/api/placeholder/80/80"
+    },
+    {
+      "id": 4,
+      "name": "Carmen Delgado",
+      "role": "Senior Developer",
+      "company": "InnovateTech",
+      "content": "Como mentora en su plataforma de mentorías, puedo decir que la experiencia es fluida y bien pensada. El sistema de matching funciona increíblemente bien y ya he podido ayudar a 15 desarrolladoras junior.",
+      "rating": 5,
+      "project": "Sistema de Mentorías Tech",
+      "image": "/api/placeholder/80/80"
+    },
+    {
+      "id": 5,
+      "name": "Alejandra Ruiz",
+      "role": "Digital Artist",
+      "company": "Independent",
+      "content": "Vender mi arte en su marketplace ha sido una experiencia transformadora. La plataforma es hermosa, fácil de usar y realmente celebra el trabajo de mujeres artistas. Mis ventas aumentaron 200%.",
+      "rating": 5,
+      "project": "Marketplace de Arte Digital Femenino",
+      "image": "/api/placeholder/80/80"
+    },
+    {
+      "id": 6,
+      "name": "Rodrigo Fernández",
+      "role": "CTO",
+      "company": "StartupBoost",
+      "content": "El bot de automatización que desarrollaron nos cambió la vida. Automatizó tareas que nos tomaban horas cada día. El equipo entiende perfectamente las necesidades de las startups tech.",
+      "rating": 5,
+      "project": "Bot de Automatización para Startups",
+      "image": "/api/placeholder/80/80"
+    }
+  ],
+  "stats": {
+    "projectsCompleted": 25,
+    "clientsSatisfied": 18,
+    "yearsExperience": 4,
+    "teamMembers": 4,
+    "linesOfCode": "50000+",
+    "cupsOfCoffee": 1247
+  }
+}

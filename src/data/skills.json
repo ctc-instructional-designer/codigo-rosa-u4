@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "category": "Frontend",
+    "skills": [
+      {
+        "name": "React",
+        "level": 95,
+        "icon": "⚛️",
+        "description": "Desarrollo de aplicaciones modernas con hooks, context y mejores prácticas"
+      },
+      {
+        "name": "JavaScript/TypeScript",
+        "level": 90,
+        "icon": "🟨",
+        "description": "ES6+, programación funcional y tipado estático"
+      },
+      {
+        "name": "HTML5 & CSS3",
+        "level": 95,
+        "icon": "🎨",
+        "description": "Semantic markup, CSS Grid, Flexbox y animaciones"
+      },
+      {
+        "name": "TailwindCSS",
+        "level": 88,
+        "icon": "🎭",
+        "description": "Utility-first CSS framework para diseño rápido y consistente"
+      },
+      {
+        "name": "Vue.js",
+        "level": 75,
+        "icon": "💚",
+        "description": "Framework progresivo para aplicaciones web interactivas"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "category": "Backend",
+    "skills": [
+      {
+        "name": "Node.js",
+        "level": 85,
+        "icon": "🟢",
+        "description": "APIs RESTful, middleware y arquitectura escalable"
+      },
+      {
+        "name": "Python",
+        "level": 80,
+        "icon": "🐍",
+        "description": "Django, FastAPI y automatización con scripts"
+      },
+      {
+        "name": "Express.js",
+        "level": 85,
+        "icon": "🚀",
+        "description": "Framework minimalista para aplicaciones web robustas"
+      },
+      {
+        "name": "PostgreSQL",
+        "level": 78,
+        "icon": "🐘",
+        "description": "Base de datos relacional avanzada con optimización de queries"
+      },
+      {
+        "name": "MongoDB",
+        "level": 72,
+        "icon": "🍃",
+        "description": "Base de datos NoSQL para aplicaciones flexibles"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "category": "Tools & DevOps",
+    "skills": [
+      {
+        "name": "Git & GitHub",
+        "level": 92,
+        "icon": "📚",
+        "description": "Control de versiones, colaboración y CI/CD workflows"
+      },
+      {
+        "name": "Docker",
+        "level": 70,
+        "icon": "🐳",
+        "description": "Containerización y orquestación de aplicaciones"
+      },
+      {
+        "name": "AWS",
+        "level": 65,
+        "icon": "☁️",
+        "description": "Deployment y servicios cloud escalables"
+      },
+      {
+        "name": "Figma",
+        "level": 88,
+        "icon": "🎨",
+        "description": "Diseño UX/UI y prototipado colaborativo"
+      },
+      {
+        "name": "Testing",
+        "level": 75,
+        "icon": "🧪",
+        "description": "Jest, React Testing Library y testing automation"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "category": "Emerging Tech",
+    "skills": [
+      {
+        "name": "AI & Machine Learning",
+        "level": 68,
+        "icon": "🤖",
+        "description": "OpenAI API, automatización inteligente y data science básico"
+      },
+      {
+        "name": "Web3 & Blockchain",
+        "level": 60,
+        "icon": "⛓️",
+        "description": "Smart contracts básicos, IPFS y aplicaciones descentralizadas"
+      },
+      {
+        "name": "React Native",
+        "level": 70,
+        "icon": "📱",
+        "description": "Desarrollo de aplicaciones móviles multiplataforma"
+      },
+      {
+        "name": "GraphQL",
+        "level": 65,
+        "icon": "🔗",
+        "description": "APIs eficientes y flexible data fetching"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "category": "Soft Skills",
+    "skills": [
+      {
+        "name": "Liderazgo de Equipos",
+        "level": 90,
+        "icon": "👥",
+        "description": "Gestión de proyectos, mentoring y comunicación efectiva"
+      },
+      {
+        "name": "Diseño UX/UI",
+        "level": 85,
+        "icon": "✨",
+        "description": "Research, wireframing, prototyping y user testing"
+      },
+      {
+        "name": "Metodologías Ágiles",
+        "level": 82,
+        "icon": "🏃‍♀️",
+        "description": "Scrum, Kanban y desarrollo iterativo"
+      },
+      {
+        "name": "Comunicación Técnica",
+        "level": 88,
+        "icon": "📢",
+        "description": "Documentación, presentaciones y technical writing"
+      },
+      {
+        "name": "Problem Solving",
+        "level": 93,
+        "icon": "🧩",
+        "description": "Análisis crítico, debugging y soluciones creativas"
+      }
+    ]
+  }
+]
